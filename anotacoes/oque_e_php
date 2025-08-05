@@ -1,0 +1,25 @@
+PHP (Hypertext Preprocessor) é uma linguagem de programação de script, amplamente utilizada no desenvolvimento web. 
+É uma linguagem de código aberto, projetada para gerar conteúdo dinâmico em páginas da web.
+ssencialmente, o PHP é executado no servidor, processando código inserido em documentos HTML e gerando a saída HTML
+que é enviada para o navegador do usuário. 
+
+Pontos chave sobre PHP:
+
+Desenvolvimento Web:
+PHP é primariamente usado para criar páginas web interativas e dinâmicas, desde
+sites simples até aplicações complexas. 
+
+
+Código Aberto:
+A natureza de código aberto do PHP facilita a colaboração e o desenvolvimento
+contínuo da linguagem, impulsionando uma comunidade ativa.
+
+
+Server-Side:
+O código PHP é executado no servidor, ao contrário do JavaScript, que é executado no
+navegador do cliente. 
+
+
+Integração com HTML:
+O PHP pode ser inserido diretamente no código HTML, permitindo a geração dinâmica
+de conteúdo. 
